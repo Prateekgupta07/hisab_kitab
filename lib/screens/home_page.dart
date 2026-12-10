@@ -30,6 +30,7 @@ class _HomeScreenState extends State<HomeScreen> {
     await DatabaseHelper().deleteFuelData(id);
     fetchData();
   }
+
   void showDeleteConfirmationDialog(BuildContext context, int id) {
     showDialog(
       context: context,
@@ -193,33 +194,33 @@ class _HomeScreenState extends State<HomeScreen> {
                 Row(
                   mainAxisAlignment: MainAxisAlignment.spaceBetween,
                   children: [
-                    Expanded(
-                      child: InkWell(
-                        onTap: () {
-                          Navigator.push(
-                              context,
-                              MaterialPageRoute(
-                                  builder: (context) => QRViewExample()));
-                        },
-                        child: Container(
-                          margin: const EdgeInsets.only(
-                            right: 20,
-                          ),
-                          height: 50,
-                          decoration: BoxDecoration(
-                              color: Colors.green,
-                              borderRadius: BorderRadius.circular(14),
-                              border: Border.all(color: Colors.blueAccent)),
-                          child: const Center(
-                            child: Text(
-                              "Send Money",
-                              style: TextStyle(
-                                  fontWeight: FontWeight.w700, fontSize: 18),
-                            ),
-                          ),
-                        ),
-                      ),
-                    ),
+                    // Expanded(
+                    //   child: InkWell(
+                    //     onTap: () {
+                    //       Navigator.push(
+                    //           context,
+                    //           MaterialPageRoute(
+                    //               builder: (context) => QRViewExample()));
+                    //     },
+                    //     child: Container(
+                    //       margin: const EdgeInsets.only(
+                    //         right: 20,
+                    //       ),
+                    //       height: 50,
+                    //       decoration: BoxDecoration(
+                    //           color: Colors.green,
+                    //           borderRadius: BorderRadius.circular(14),
+                    //           border: Border.all(color: Colors.blueAccent)),
+                    //       child: const Center(
+                    //         child: Text(
+                    //           "Send Money",
+                    //           style: TextStyle(
+                    //               fontWeight: FontWeight.w700, fontSize: 18),
+                    //         ),
+                    //       ),
+                    //     ),
+                    //   ),
+                    // ),
                     InkWell(
                       onTap: () async {
                         // Navigate to EditScreen and wait for the result
